@@ -1,0 +1,5 @@
+Add your Floating Calculator app file in this folder with this exact name:
+
+floating-calculator.apk
+
+Delete this text file once your APK is added (it is not linked anywhere on the website).
